@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Interaktivní vánoční příběh Aleše, paní Alešové a Herberta."
+    >
+    <title>Vánoční příběh Aleše</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Vánoční příběh Aleše – začátek">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span>Vánoční příběh</span>
+      </a>
+      <div class="scoreboard" aria-label="Aktuální skóre postav">
+        <span class="score"><span>Aleš</span><strong id="score-ales">0</strong></span>
+        <span class="score"><span>Alešová</span><strong id="score-alesova">0</strong></span>
+        <span class="score"><span>Herbert</span><strong id="score-herbert">0</strong></span>
+      </div>
+      <button class="restart-button" id="restart" type="button">Začít znovu</button>
+    </header>
+
+    <main class="game">
+      <section class="stage" aria-label="Scéna vánočního příběhu">
+        <div class="snow snow-one" aria-hidden="true"></div>
+        <div class="snow snow-two" aria-hidden="true"></div>
+        <div class="speech-bubble" aria-live="polite" aria-atomic="true">
+          <p class="speaker" id="speaker">Vypravěč</p>
+          <p class="dialogue" id="dialogue"></p>
+        </div>
+
+        <div class="characters" aria-label="Postavy">
+          <div class="character character-ales" data-character="ales">
+            <div class="person" aria-hidden="true">
+              <span class="hair"></span>
+              <span class="face"><span class="eyes"></span></span>
+              <span class="beard"></span>
+              <span class="body"></span>
+            </div>
+            <span class="character-name">Aleš</span>
+          </div>
+          <div class="character character-alesova" data-character="alesova">
+            <div class="person" aria-hidden="true">
+              <span class="hair"></span>
+              <span class="face"><span class="eyes"></span></span>
+              <span class="body"></span>
+            </div>
+            <span class="character-name">Alešová</span>
+          </div>
+          <div class="character character-herbert" data-character="herbert">
+            <div class="person" aria-hidden="true">
+              <span class="hair"></span>
+              <span class="face"><span class="eyes"></span></span>
+              <span class="beard"></span>
+              <span class="body"></span>
+            </div>
+            <span class="character-name">Herbert</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="choice-panel">
+      <div class="choice-inner">
+        <p class="choice-heading" id="choice-heading">Načítání příběhu…</p>
+        <div class="choices" id="choices" role="group" aria-label="Možnosti"></div>
+      </div>
+    </footer>
+  </body>
+</html>
